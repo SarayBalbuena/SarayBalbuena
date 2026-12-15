@@ -23,20 +23,19 @@ I work mostly with **React, Angular and TypeScript**, and I like writing the bac
 
 - 🔭 Currently building **Wind Tunnel Logbook**, a full-stack app for indoor skydiving flight time
 - 🤖 Building **AI-assisted development workflows**: Claude Code agents, skills, hooks and MCP integrations (Figma, Jira, Notion)
-- 🧪 Into testing, good tooling (Biome, Vitest) and design systems
 - 🎓 Final degree project: an interactive wiki built with Jekyll
 
 <br/>
 
-## 🧰 Tech stack
+## ⚡ Right now
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=ts,js,react,angular,vite,sass,html,css&perline=8" alt="Frontend" />
-<br/>
-<img src="https://skillicons.dev/icons?i=nestjs,nodejs,mongodb,docker,git,github,vitest,jekyll&perline=8" alt="Backend and tools" />
-
-</div>
+<table>
+  <tr>
+    <td width="33%" valign="top"><b>🔨 Building</b><br/>Wind Tunnel Logbook, a full-stack app with React 19 and NestJS.</td>
+    <td width="33%" valign="top"><b>🧠 Exploring</b><br/>AI agents, MCP and how they fit into everyday frontend work.</td>
+    <td width="33%" valign="top"><b>🪂 Off the keyboard</b><br/>Indoor skydiving, and the reason the logbook exists.</td>
+  </tr>
+</table>
 
 <br/>
 
@@ -118,20 +117,10 @@ I work mostly with **React, Angular and TypeScript**, and I like writing the bac
 
 <br/>
 
-## 📊 GitHub activity
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SarayBalbuena&layout=compact&hide_border=true&bg_color=0D1117&title_color=3B82F6&text_color=C9D1D9&langs_count=6" alt="Top languages" />
-
-</div>
-
-<br/>
+---
 
 <div align="center">
 
 💬 Feel free to open an issue or reach out on any of my repos.
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:1E3A8A,50:2563EB,100:0EA5E9&section=footer" alt="footer" />
 
 </div>
