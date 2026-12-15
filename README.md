@@ -27,16 +27,11 @@ I work mostly with **React and TypeScript**, and I like writing the backend that
 
 ## 🤖 AI at work
 
-A big part of my day-to-day at Seat Code is building and maintaining the **AI-assisted workflow** our frontend team uses, built around **Claude Code**. It's not just using an assistant: I design how it works, what it can touch and how we know it's doing a good job.
+AI is a big part of my work at Seat Code. I build and maintain the **AI-assisted workflow** our frontend team uses with **Claude Code**, so it's not just using an assistant: I design how it works and how we know it works well.
 
-- **Agents**: I define specialised agents for architecture advice, writing tests, authoring PRs, updating dependencies and checking Figma, each with its own scope and instructions
-- **Skills and commands**: I write reusable skills for creating components and features following our conventions, opening PRs, validating stories, updating dependencies and running the full verification gate in one command
-- **Design to code**: I automate checking what we build against Figma, with visual comparisons and evidence packs attached to the work
-- **Integrations**: I connect the assistant through MCP to Figma, Jira and Notion, so it can read designs and tickets and post release comments back
-- **Guardrails**: I configure permissions, hooks that auto-format every edit and block risky changes, and review guidelines that tell AI reviewers what is worth flagging
-- **Review process**: I run AI code review before every PR and triage automated review comments before applying any of them
-- **Measuring it**: I write evals to validate agents and skills against test cases, so the workflow can be improved with data and not by feel
-- **Documentation for the AI**: I maintain the project's `CLAUDE.md`, rules and architecture docs so the assistant follows the same conventions as the team
+- 🧩 **Agents and skills** that automate everyday tasks like tests, PRs, reviews and dependency updates
+- 🔌 **MCP integrations** with Figma, Jira and Notion, to go from design and ticket to code
+- 🛡 **Guardrails and evals** so the results are safe, consistent and measurable
 
 ## 🪂 Featured: Wind Tunnel Logbook
 
