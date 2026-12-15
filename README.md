@@ -9,7 +9,7 @@
 <br/>
 
 ![Followers](https://img.shields.io/github/followers/SarayBalbuena?style=for-the-badge&logo=github&color=2563EB&labelColor=1e1e2e)
-![Repos](https://img.shields.io/badge/Public_repos-9-EC4899?style=for-the-badge&logo=github&labelColor=1e1e2e)
+![Repos](https://img.shields.io/badge/Public_repos-9-0EA5E9?style=for-the-badge&logo=github&labelColor=1e1e2e)
 ![Company](https://img.shields.io/badge/@_Seat_Code-1E40AF?style=for-the-badge&labelColor=1e1e2e)
 
 </div>
