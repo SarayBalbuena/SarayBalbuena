@@ -42,4 +42,6 @@ Track your indoor skydiving flight time: individual, coaching and shared session
 
 <sub>💬 Feel free to open an issue or reach out on any of my repos.</sub>
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:0EA5E9,50:2563EB,100:1E3A8A&section=footer&reversal=true&animation=fadeIn" alt="footer" />
+
 </div>
