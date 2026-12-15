@@ -26,30 +26,20 @@ I work mostly with **React, Angular and TypeScript**, and I like writing the bac
 
 ## ⚡ Right now
 
-<table>
-  <tr>
-    <td width="33%" valign="top"><b>🔨 Building</b><br/>Wind Tunnel Logbook, a full-stack app with React 19 and NestJS.</td>
-    <td width="33%" valign="top"><b>🧠 Exploring</b><br/>AI agents, MCP and how they fit into everyday frontend work.</td>
-    <td width="33%" valign="top"><b>🪂 Off the keyboard</b><br/>Indoor skydiving, and the reason the logbook exists.</td>
-  </tr>
-</table>
+<p align="center">
+<img src="https://raw.githubusercontent.com/SarayBalbuena/SarayBalbuena/main/assets/now-building.svg" width="32%" alt="Building" />
+<img src="https://raw.githubusercontent.com/SarayBalbuena/SarayBalbuena/main/assets/now-exploring.svg" width="32%" alt="Exploring" />
+<img src="https://raw.githubusercontent.com/SarayBalbuena/SarayBalbuena/main/assets/now-sky.svg" width="32%" alt="Off the keyboard" />
+</p>
 
 <br/>
 
 ## 🤖 AI & automation
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <b>Agentic workflows</b><br/>
-      Custom <b>Claude Code</b> agents, skills, slash commands and hooks to automate reviews, validation and repetitive dev tasks.
-    </td>
-    <td width="50%" valign="top">
-      <b>MCP integrations</b><br/>
-      Connecting AI assistants to <b>Figma</b>, <b>Jira</b> and <b>Notion</b> so design, tickets and docs feed straight into the code.
-    </td>
-  </tr>
-</table>
+<p align="center">
+<img src="https://raw.githubusercontent.com/SarayBalbuena/SarayBalbuena/main/assets/ai-agents.svg" width="48%" alt="Agentic workflows" />
+<img src="https://raw.githubusercontent.com/SarayBalbuena/SarayBalbuena/main/assets/ai-mcp.svg" width="48%" alt="MCP integrations" />
+</p>
 
 <div align="center">
 <img src="https://img.shields.io/badge/Claude_Code-1E40AF?style=flat-square&logo=anthropic&logoColor=white" />
@@ -64,53 +54,27 @@ I work mostly with **React, Angular and TypeScript**, and I like writing the bac
 
 > Track your indoor skydiving flight time: individual, coaching and shared sessions, plus reports on your progress.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎨 <a href="https://github.com/SarayBalbuena/wind-tunnel-registry-frontend">Frontend</a></h3>
-      Dashboard with Google sign-in, protected routes and light/dark mode.<br/><br/>
-      <img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-      <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
-      <img src="https://img.shields.io/badge/Chakra_UI_v3-319795?style=flat-square&logo=chakraui&logoColor=white" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>⚙️ <a href="https://github.com/SarayBalbuena/wind-tunnel-registry-backend">Backend</a></h3>
-      REST API with Google OAuth2 + JWT, flight entries, bulk import, reports and Swagger docs.<br/><br/>
-      <img src="https://img.shields.io/badge/NestJS_11-E0234E?style=flat-square&logo=nestjs&logoColor=white" />
-      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
-      <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" />
-      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+<a href="https://github.com/SarayBalbuena/wind-tunnel-registry-frontend"><img src="https://raw.githubusercontent.com/SarayBalbuena/SarayBalbuena/main/assets/wt-front.svg" width="48%" alt="Wind Tunnel frontend" /></a>
+<a href="https://github.com/SarayBalbuena/wind-tunnel-registry-backend"><img src="https://raw.githubusercontent.com/SarayBalbuena/SarayBalbuena/main/assets/wt-back.svg" width="48%" alt="Wind Tunnel backend" /></a>
+</p>
 
 <br/>
 
 ## 📂 More projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <b>🎵 <a href="https://github.com/SarayBalbuena/music-displayer">music-displayer</a></b><br/>
-      Angular music manager with full CRUD against a mock iTunes-style API.
-    </td>
-    <td width="50%" valign="top">
-      <b>🗂 <a href="https://github.com/SarayBalbuena/item-manager">item-manager</a></b><br/>
-      Angular app to search, sort and favorite items. <a href="https://saraybalbuena.github.io/item-manager/">Live demo →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <b>📖 <a href="https://github.com/SarayBalbuena/tfg-plantilla">tfg-plantilla</a></b><br/>
-      Final degree project: interactive wiki for <i>Tsubasa Reservoir Chronicle</i>. <a href="https://saraybalbuena.github.io/tfg-plantilla/">Live site →</a>
-    </td>
-    <td width="50%" valign="top">
-      <b>🔎 <a href="https://github.com/SarayBalbuena/React-Itunes">React-Itunes</a></b><br/>
-      Search albums in the iTunes catalog with grid and list views.
-    </td>
-  </tr>
-</table>
+<p align="center">
+<a href="https://github.com/SarayBalbuena/music-displayer"><img src="https://raw.githubusercontent.com/SarayBalbuena/SarayBalbuena/main/assets/p-music.svg" width="48%" alt="music-displayer" /></a>
+<a href="https://github.com/SarayBalbuena/item-manager"><img src="https://raw.githubusercontent.com/SarayBalbuena/SarayBalbuena/main/assets/p-item.svg" width="48%" alt="item-manager" /></a>
+</p>
+<p align="center">
+<a href="https://github.com/SarayBalbuena/tfg-plantilla"><img src="https://raw.githubusercontent.com/SarayBalbuena/SarayBalbuena/main/assets/p-tfg.svg" width="48%" alt="tfg-plantilla" /></a>
+<a href="https://github.com/SarayBalbuena/React-Itunes"><img src="https://raw.githubusercontent.com/SarayBalbuena/SarayBalbuena/main/assets/p-itunes.svg" width="48%" alt="React-Itunes" /></a>
+</p>
+
+<div align="center">
+<sub>🔗 Live: <a href="https://saraybalbuena.github.io/item-manager/">item-manager</a> · <a href="https://saraybalbuena.github.io/tfg-plantilla/">tfg-plantilla</a></sub>
+</div>
 
 <br/>
 
