@@ -27,15 +27,27 @@ I work mostly with **React and TypeScript**, and I like writing the backend that
 
 ## 🤖 AI at work
 
-At Seat Code I've set up an AI-assisted workflow for our frontend team, built around **Claude Code**:
+At Seat Code I've set up an AI-assisted workflow for our frontend team, built around **Claude Code**. This is how a task flows through it:
 
-- 🧩 **Specialised agents**: architecture advisor, test writer, PR author, dependency updater and Figma checker, each with its own scope and instructions
-- 🛠 **Reusable skills and commands**: create components and features following our conventions, open PRs, verify the whole gate (lint, types, tests) in one pass
-- 🎨 **Design to code**: checking implementations against Figma, with visual comparisons and evidence packs attached to the work
-- 🎫 **Jira and Notion in the loop**: validating stories against their acceptance criteria and posting release comments through MCP
+```mermaid
+flowchart LR
+    A["🎫 Jira story<br/><sub>via MCP</sub>"] --> B["🧩 Plan<br/><sub>architecture agent</sub>"]
+    B --> C["⌨️ Build<br/><sub>skills + conventions</sub>"]
+    C --> D["🧪 Test<br/><sub>test-writer agent</sub>"]
+    D --> E["🎨 Check<br/><sub>Figma comparison</sub>"]
+    E --> F["✅ Verify<br/><sub>lint · types · tests</sub>"]
+    F --> G["🔍 AI review"]
+    G --> H["🚀 Pull request"]
+
+    classDef step fill:#2563EB,stroke:#1E3A8A,color:#fff,rx:8,ry:8;
+    class A,B,C,D,E,F,G,H step;
+```
+
+**Around it**
+
 - 🛡 **Guardrails**: permission rules, hooks that auto-format every edit and block risky changes, and a `REVIEW.md` that tells AI reviewers what is worth flagging
-- ✅ **Review loop**: AI code review before every PR, plus triage of automated review comments before touching the code
-- 📏 **Evals**: validation of skills and agents against test cases, so the workflow can be measured and improved
+- 📏 **Evals**: skills and agents are validated against test cases, so the workflow can be measured and improved
+- 🔌 **MCP**: Figma, Jira and Notion connected, including release comments posted back to Jira
 
 ## 🪂 Featured: Wind Tunnel Logbook
 
