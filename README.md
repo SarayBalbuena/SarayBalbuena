@@ -21,9 +21,9 @@ I work mostly with **React and TypeScript**, and I like writing the backend that
 
 ## ⚡ Right now
 
-- 🔨 **Building** Wind Tunnel Logbook, a full-stack app with React 19 and NestJS
-- 🧠 **Exploring** how AI agents and MCP fit into everyday frontend work
-- 🪂 **Off the keyboard** indoor skydiving, and the reason the logbook exists
+- **Building** Wind Tunnel Logbook, a full-stack app with React 19 and NestJS
+- **Exploring** how AI agents and MCP fit into everyday frontend work
+- **Off the keyboard** indoor skydiving, and the reason the logbook exists
 
 ## 🤖 AI at work
 
