@@ -14,86 +14,35 @@
 
 </div>
 
-<br/>
-
-<div align="center">
-
-[**About**](#-about) · [**Now**](#-right-now) · [**AI**](#-ai--automation) · [**Projects**](#-featured-wind-tunnel-logbook)
-
-</div>
-
-<br/>
-
 ## ✨ About
 
 I'm a **frontend engineer** who cares about interfaces that feel good to use and code that is pleasant to maintain.
 I work mostly with **React, Angular and TypeScript**, and I like writing the backend that goes with them when a project calls for it.
 
-<br/>
-
 ## ⚡ Right now
 
-> [!NOTE]
-> 🔨 **Building** · Wind Tunnel Logbook, a full-stack app with React 19 and NestJS
-
-> [!TIP]
-> 🧠 **Exploring** · AI agents, MCP and how they fit into everyday frontend work
-
-> [!IMPORTANT]
-> 🪂 **Off the keyboard** · Indoor skydiving, and the reason the logbook exists
-
-<br/>
+- 🔨 **Building** Wind Tunnel Logbook, a full-stack app with React 19 and NestJS
+- 🧠 **Exploring** AI agents, MCP and how they fit into everyday frontend work
+- 🪂 **Off the keyboard** indoor skydiving, and the reason the logbook exists
 
 ## 🤖 AI & automation
 
-**Agentic workflows** · Custom Claude Code agents, skills, slash commands and hooks to automate reviews, validation and repetitive dev tasks.
-
-**MCP integrations** · Connecting AI assistants to Figma, Jira and Notion so design, tickets and docs feed straight into the code.
-
-<img src="https://img.shields.io/badge/Claude_Code-1E40AF?style=flat-square&logo=anthropic&logoColor=white" />
-<img src="https://img.shields.io/badge/MCP-2563EB?style=flat-square" />
-<img src="https://img.shields.io/badge/Gemini_CLI-0EA5E9?style=flat-square&logo=googlegemini&logoColor=white" />
-<img src="https://img.shields.io/badge/Playwright_E2E-3B82F6?style=flat-square&logo=playwright&logoColor=white" />
-
-<br/>
+- **Agentic workflows**: custom Claude Code agents, skills, slash commands and hooks to automate reviews, validation and repetitive dev tasks
+- **MCP integrations**: connecting AI assistants to Figma, Jira and Notion so design, tickets and docs feed straight into the code
 
 ## 🪂 Featured: Wind Tunnel Logbook
 
-> Track your indoor skydiving flight time: individual, coaching and shared sessions, plus reports on your progress.
+Track your indoor skydiving flight time: individual, coaching and shared sessions, plus reports on your progress.
 
-### 🎨 [Frontend](https://github.com/SarayBalbuena/wind-tunnel-registry-frontend)
-Dashboard with Google sign-in, protected routes and light/dark mode.
-
-<img src="https://img.shields.io/badge/React_19-1E40AF?style=flat-square&logo=react&logoColor=white" />
-<img src="https://img.shields.io/badge/TypeScript-2563EB?style=flat-square&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/Vite-3B82F6?style=flat-square&logo=vite&logoColor=white" />
-<img src="https://img.shields.io/badge/Chakra_UI_v3-0EA5E9?style=flat-square&logo=chakraui&logoColor=white" />
-
-### ⚙️ [Backend](https://github.com/SarayBalbuena/wind-tunnel-registry-backend)
-REST API with Google OAuth2 + JWT, flight entries, bulk import, reports and Swagger docs.
-
-<img src="https://img.shields.io/badge/NestJS_11-1E40AF?style=flat-square&logo=nestjs&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB-2563EB?style=flat-square&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/Vitest-3B82F6?style=flat-square&logo=vitest&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-0EA5E9?style=flat-square&logo=docker&logoColor=white" />
-
-<br/>
+- 🎨 **[Frontend](https://github.com/SarayBalbuena/wind-tunnel-registry-frontend)**: dashboard with Google sign-in, protected routes and light/dark mode. *React 19 · TypeScript · Vite · Chakra UI*
+- ⚙️ **[Backend](https://github.com/SarayBalbuena/wind-tunnel-registry-backend)**: REST API with Google OAuth2 + JWT, bulk import, reports and Swagger docs. *NestJS · MongoDB · Vitest · Docker*
 
 ## 📂 More projects
 
-### 🎵 [music-displayer](https://github.com/SarayBalbuena/music-displayer)
-Angular music manager with full CRUD against a mock iTunes-style API.
-
-### 🗂 [item-manager](https://github.com/SarayBalbuena/item-manager)
-Angular app to search, sort and favorite items. **[Live demo →](https://saraybalbuena.github.io/item-manager/)**
-
-### 📖 [tfg-plantilla](https://github.com/SarayBalbuena/tfg-plantilla)
-Final degree project, an interactive wiki for *Tsubasa Reservoir Chronicle*. **[Live site →](https://saraybalbuena.github.io/tfg-plantilla/)**
-
-### 🔎 [React-Itunes](https://github.com/SarayBalbuena/React-Itunes)
-Search albums in the iTunes catalog with grid and list views.
-
-<br/>
+- 🎵 **[music-displayer](https://github.com/SarayBalbuena/music-displayer)**: Angular music manager with full CRUD against a mock iTunes-style API
+- 🗂 **[item-manager](https://github.com/SarayBalbuena/item-manager)**: Angular app to search, sort and favorite items · [live demo](https://saraybalbuena.github.io/item-manager/)
+- 📖 **[tfg-plantilla](https://github.com/SarayBalbuena/tfg-plantilla)**: final degree project, an interactive wiki for *Tsubasa Reservoir Chronicle* · [live site](https://saraybalbuena.github.io/tfg-plantilla/)
+- 🔎 **[React-Itunes](https://github.com/SarayBalbuena/React-Itunes)**: search albums in the iTunes catalog with grid and list views
 
 <div align="center">
 
