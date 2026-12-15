@@ -27,11 +27,7 @@ I work mostly with **React and TypeScript**, and I like writing the backend that
 
 ## 🤖 AI at work
 
-AI is a big part of my work at Seat Code. I build and maintain the **AI-assisted workflow** our frontend team uses with **Claude Code**, so it's not just using an assistant: I design how it works and how we know it works well.
-
-- 🧩 **Agents and skills** that automate everyday tasks like tests, PRs, reviews and dependency updates
-- 🔌 **MCP integrations** with Figma, Jira and Notion, to go from design and ticket to code
-- 🛡 **Guardrails and evals** so the results are safe, consistent and measurable
+I build AI-assisted workflows with **Claude Code**: agents and skills that automate tests, PRs and reviews, MCP integrations with Figma, Jira and Notion, and the guardrails and evals that keep it all reliable.
 
 ## 🪂 Featured: Wind Tunnel Logbook
 
