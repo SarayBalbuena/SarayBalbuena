@@ -3,7 +3,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0EA5E9,50:2563EB,100:1E3A8A&text=Saray%20Balbuena&fontColor=ffffff&fontSize=56&fontAlignY=36&desc=Frontend%20Engineer%20%C2%B7%20Seat%20Code&descSize=20&descAlignY=58&animation=fadeIn" alt="Saray Balbuena banner" />
 
 <a href="https://github.com/SarayBalbuena">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=3B82F6&center=true&vCenter=true&width=560&lines=Building+clean+UIs+with+React+%26+Angular;TypeScript+all+the+way+down;Full-stack+when+the+project+needs+it+%F0%9F%9B%A0;AI-assisted+workflows+with+Claude+Code+%F0%9F%A4%96;Also+obsessed+with+indoor+skydiving+%F0%9F%AA%82" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=3B82F6&center=true&vCenter=true&width=560&lines=Building+clean+UIs+with+React+%26+TypeScript;TypeScript+all+the+way+down;Full-stack+when+the+project+needs+it+%F0%9F%9B%A0;AI-assisted+workflows+with+Claude+Code+%F0%9F%A4%96;Also+obsessed+with+indoor+skydiving+%F0%9F%AA%82" alt="Typing animation" />
 </a>
 
 <br/>
@@ -17,7 +17,7 @@
 ## ✨ About
 
 I'm a **frontend engineer** who cares about interfaces that feel good to use and code that is pleasant to maintain.
-I work mostly with **React, Angular and TypeScript**, and I like writing the backend that goes with them when a project calls for it.
+I work mostly with **React and TypeScript**, and I like writing the backend that goes with them when a project calls for it.
 
 ## ⚡ Right now
 
