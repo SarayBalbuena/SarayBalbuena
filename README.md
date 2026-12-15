@@ -1,16 +1,16 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:6366F1,50:8B5CF6,100:EC4899&text=Saray%20Balbuena&fontColor=ffffff&fontSize=56&fontAlignY=36&desc=Frontend%20Engineer%20%C2%B7%20Seat%20Code&descSize=20&descAlignY=58&animation=fadeIn" alt="Saray Balbuena banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0EA5E9,50:2563EB,100:1E3A8A&text=Saray%20Balbuena&fontColor=ffffff&fontSize=56&fontAlignY=36&desc=Frontend%20Engineer%20%C2%B7%20Seat%20Code&descSize=20&descAlignY=58&animation=fadeIn" alt="Saray Balbuena banner" />
 
 <a href="https://github.com/SarayBalbuena">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=8B5CF6&center=true&vCenter=true&width=560&lines=Building+clean+UIs+with+React+%26+Angular;TypeScript+all+the+way+down;Full-stack+when+the+project+needs+it+%F0%9F%9B%A0;Also+obsessed+with+indoor+skydiving+%F0%9F%AA%82" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=3B82F6&center=true&vCenter=true&width=560&lines=Building+clean+UIs+with+React+%26+Angular;TypeScript+all+the+way+down;Full-stack+when+the+project+needs+it+%F0%9F%9B%A0;AI-assisted+workflows+with+Claude+Code+%F0%9F%A4%96;Also+obsessed+with+indoor+skydiving+%F0%9F%AA%82" alt="Typing animation" />
 </a>
 
 <br/>
 
-![Followers](https://img.shields.io/github/followers/SarayBalbuena?style=for-the-badge&logo=github&color=8B5CF6&labelColor=1e1e2e)
+![Followers](https://img.shields.io/github/followers/SarayBalbuena?style=for-the-badge&logo=github&color=2563EB&labelColor=1e1e2e)
 ![Repos](https://img.shields.io/badge/Public_repos-9-EC4899?style=for-the-badge&logo=github&labelColor=1e1e2e)
-![Company](https://img.shields.io/badge/@_Seat_Code-6366F1?style=for-the-badge&labelColor=1e1e2e)
+![Company](https://img.shields.io/badge/@_Seat_Code-1E40AF?style=for-the-badge&labelColor=1e1e2e)
 
 </div>
 
@@ -22,6 +22,7 @@ I'm a **frontend engineer** who cares about interfaces that feel good to use and
 I work mostly with **React, Angular and TypeScript**, and I like writing the backend that goes with them when a project calls for it.
 
 - 🔭 Currently building **Wind Tunnel Logbook**, a full-stack app for indoor skydiving flight time
+- 🤖 Building **AI-assisted development workflows**: Claude Code agents, skills, hooks and MCP integrations (Figma, Jira, Notion)
 - 🧪 Into testing, good tooling (Biome, Vitest) and design systems
 - 🎓 Final degree project: an interactive wiki built with Jekyll
 
@@ -35,6 +36,30 @@ I work mostly with **React, Angular and TypeScript**, and I like writing the bac
 <br/>
 <img src="https://skillicons.dev/icons?i=nestjs,nodejs,mongodb,docker,git,github,vitest,jekyll&perline=8" alt="Backend and tools" />
 
+</div>
+
+<br/>
+
+## 🤖 AI & automation
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Agentic workflows</b><br/>
+      Custom <b>Claude Code</b> agents, skills, slash commands and hooks to automate reviews, validation and repetitive dev tasks.
+    </td>
+    <td width="50%" valign="top">
+      <b>MCP integrations</b><br/>
+      Connecting AI assistants to <b>Figma</b>, <b>Jira</b> and <b>Notion</b> so design, tickets and docs feed straight into the code.
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+<img src="https://img.shields.io/badge/Claude_Code-1E40AF?style=flat-square&logo=anthropic&logoColor=white" />
+<img src="https://img.shields.io/badge/MCP-2563EB?style=flat-square" />
+<img src="https://img.shields.io/badge/Gemini_CLI-0EA5E9?style=flat-square&logo=googlegemini&logoColor=white" />
+<img src="https://img.shields.io/badge/Playwright_E2E-3B82F6?style=flat-square&logo=playwright&logoColor=white" />
 </div>
 
 <br/>
@@ -97,7 +122,7 @@ I work mostly with **React, Angular and TypeScript**, and I like writing the bac
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SarayBalbuena&layout=compact&hide_border=true&bg_color=0D1117&title_color=8B5CF6&text_color=C9D1D9&langs_count=6" alt="Top languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SarayBalbuena&layout=compact&hide_border=true&bg_color=0D1117&title_color=3B82F6&text_color=C9D1D9&langs_count=6" alt="Top languages" />
 
 </div>
 
@@ -107,6 +132,6 @@ I work mostly with **React, Angular and TypeScript**, and I like writing the bac
 
 💬 Feel free to open an issue or reach out on any of my repos.
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:EC4899,50:8B5CF6,100:6366F1&section=footer" alt="footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:1E3A8A,50:2563EB,100:0EA5E9&section=footer" alt="footer" />
 
 </div>
