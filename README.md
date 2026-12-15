@@ -29,6 +29,8 @@ I work mostly with **React and TypeScript**, and I like writing the backend that
 
 I build AI-assisted workflows with **Claude Code**: agents and skills that automate tests, PRs and reviews, MCP integrations with Figma, Jira and Notion, and the guardrails and evals that keep it all reliable.
 
+A big focus is **validation**: an AI validator that reads a Jira story, checks each acceptance criterion in the real app across devices and markets with Playwright, and has an independent check re-verify every failure. Every verdict (pass, fail or needs a human) comes with screenshots and the observed value, and nothing is marked without evidence.
+
 ## 🪂 Featured: Wind Tunnel Logbook
 
 Track your indoor skydiving flight time: individual, coaching and shared sessions, plus reports on your progress.
