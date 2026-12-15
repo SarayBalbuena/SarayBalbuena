@@ -21,9 +21,6 @@
 I'm a **frontend engineer** who cares about interfaces that feel good to use and code that is pleasant to maintain.
 I work mostly with **React, Angular and TypeScript**, and I like writing the backend that goes with them when a project calls for it.
 
-- 🔭 Currently building **Wind Tunnel Logbook**, a full-stack app for indoor skydiving flight time
-- 🤖 Building **AI-assisted development workflows**: Claude Code agents, skills, hooks and MCP integrations (Figma, Jira, Notion)
-- 🎓 Final degree project: an interactive wiki built with Jekyll
 
 <br/>
 
