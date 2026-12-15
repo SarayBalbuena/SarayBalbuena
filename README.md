@@ -16,72 +16,53 @@
 
 <br/>
 
-## ✨ About me
+## About
 
 I'm a **frontend engineer** who cares about interfaces that feel good to use and code that is pleasant to maintain.
 I work mostly with **React, Angular and TypeScript**, and I like writing the backend that goes with them when a project calls for it.
 
+---
 
-<br/>
+## Right now
 
-## ⚡ Right now
+- 🔨 **Building** Wind Tunnel Logbook, a full-stack app with React 19 and NestJS
+- 🧠 **Exploring** AI agents, MCP and how they fit into everyday frontend work
+- 🪂 **Off the keyboard** indoor skydiving, and the reason the logbook exists
 
-<p align="center">
-<img src="https://raw.githubusercontent.com/SarayBalbuena/SarayBalbuena/main/assets/now-building.svg" width="32%" alt="Building" />
-<img src="https://raw.githubusercontent.com/SarayBalbuena/SarayBalbuena/main/assets/now-exploring.svg" width="32%" alt="Exploring" />
-<img src="https://raw.githubusercontent.com/SarayBalbuena/SarayBalbuena/main/assets/now-sky.svg" width="32%" alt="Off the keyboard" />
-</p>
+---
 
-<br/>
+## AI & automation
 
-## 🤖 AI & automation
+- **Agentic workflows** · Custom Claude Code agents, skills, slash commands and hooks to automate reviews, validation and repetitive dev tasks
+- **MCP integrations** · Connecting AI assistants to Figma, Jira and Notion so design, tickets and docs feed straight into the code
 
-<p align="center">
-<img src="https://raw.githubusercontent.com/SarayBalbuena/SarayBalbuena/main/assets/ai-agents.svg" width="48%" alt="Agentic workflows" />
-<img src="https://raw.githubusercontent.com/SarayBalbuena/SarayBalbuena/main/assets/ai-mcp.svg" width="48%" alt="MCP integrations" />
-</p>
+---
 
-<div align="center">
-<img src="https://img.shields.io/badge/Claude_Code-1E40AF?style=flat-square&logo=anthropic&logoColor=white" />
-<img src="https://img.shields.io/badge/MCP-2563EB?style=flat-square" />
-<img src="https://img.shields.io/badge/Gemini_CLI-0EA5E9?style=flat-square&logo=googlegemini&logoColor=white" />
-<img src="https://img.shields.io/badge/Playwright_E2E-3B82F6?style=flat-square&logo=playwright&logoColor=white" />
-</div>
+## Featured: Wind Tunnel Logbook
 
-<br/>
+Track your indoor skydiving flight time: individual, coaching and shared sessions, plus reports on your progress.
 
-## 🪂 Featured project: Wind Tunnel Logbook
+**[wind-tunnel-registry-frontend](https://github.com/SarayBalbuena/wind-tunnel-registry-frontend)**
+Dashboard with Google sign-in, protected routes and light/dark mode.
+`React 19` `TypeScript` `Vite` `Chakra UI`
 
-> Track your indoor skydiving flight time: individual, coaching and shared sessions, plus reports on your progress.
+**[wind-tunnel-registry-backend](https://github.com/SarayBalbuena/wind-tunnel-registry-backend)**
+REST API with Google OAuth2 + JWT, flight entries, bulk import, reports and Swagger docs.
+`NestJS` `MongoDB` `Vitest` `Docker`
 
-<p align="center">
-<a href="https://github.com/SarayBalbuena/wind-tunnel-registry-frontend"><img src="https://raw.githubusercontent.com/SarayBalbuena/SarayBalbuena/main/assets/wt-front.svg" width="48%" alt="Wind Tunnel frontend" /></a>
-<a href="https://github.com/SarayBalbuena/wind-tunnel-registry-backend"><img src="https://raw.githubusercontent.com/SarayBalbuena/SarayBalbuena/main/assets/wt-back.svg" width="48%" alt="Wind Tunnel backend" /></a>
-</p>
+---
 
-<br/>
+## More projects
 
-## 📂 More projects
-
-<p align="center">
-<a href="https://github.com/SarayBalbuena/music-displayer"><img src="https://raw.githubusercontent.com/SarayBalbuena/SarayBalbuena/main/assets/p-music.svg" width="48%" alt="music-displayer" /></a>
-<a href="https://github.com/SarayBalbuena/item-manager"><img src="https://raw.githubusercontent.com/SarayBalbuena/SarayBalbuena/main/assets/p-item.svg" width="48%" alt="item-manager" /></a>
-</p>
-<p align="center">
-<a href="https://github.com/SarayBalbuena/tfg-plantilla"><img src="https://raw.githubusercontent.com/SarayBalbuena/SarayBalbuena/main/assets/p-tfg.svg" width="48%" alt="tfg-plantilla" /></a>
-<a href="https://github.com/SarayBalbuena/React-Itunes"><img src="https://raw.githubusercontent.com/SarayBalbuena/SarayBalbuena/main/assets/p-itunes.svg" width="48%" alt="React-Itunes" /></a>
-</p>
-
-<div align="center">
-<sub>🔗 Live: <a href="https://saraybalbuena.github.io/item-manager/">item-manager</a> · <a href="https://saraybalbuena.github.io/tfg-plantilla/">tfg-plantilla</a></sub>
-</div>
-
-<br/>
+- **[music-displayer](https://github.com/SarayBalbuena/music-displayer)** · Angular music manager with full CRUD against a mock iTunes-style API
+- **[item-manager](https://github.com/SarayBalbuena/item-manager)** · Angular app to search, sort and favorite items · [live demo](https://saraybalbuena.github.io/item-manager/)
+- **[tfg-plantilla](https://github.com/SarayBalbuena/tfg-plantilla)** · Final degree project, an interactive wiki for *Tsubasa Reservoir Chronicle* · [live site](https://saraybalbuena.github.io/tfg-plantilla/)
+- **[React-Itunes](https://github.com/SarayBalbuena/React-Itunes)** · Search albums in the iTunes catalog with grid and list views
 
 ---
 
 <div align="center">
 
-💬 Feel free to open an issue or reach out on any of my repos.
+<sub>💬 Feel free to open an issue or reach out on any of my repos.</sub>
 
 </div>
