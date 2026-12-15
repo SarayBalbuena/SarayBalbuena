@@ -8,10 +8,10 @@
 
 <br/>
 
-![Company](https://img.shields.io/badge/@_Seat_Code-1E40AF?style=for-the-badge&labelColor=1e1e2e)
 ![React](https://img.shields.io/badge/React-2563EB?style=for-the-badge&logo=react&logoColor=white&labelColor=1e1e2e)
 ![TypeScript](https://img.shields.io/badge/TypeScript-0EA5E9?style=for-the-badge&logo=typescript&logoColor=white&labelColor=1e1e2e)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-3B82F6?style=for-the-badge&logo=anthropic&logoColor=white&labelColor=1e1e2e)
+![Playwright](https://img.shields.io/badge/Playwright-1E40AF?style=for-the-badge&logo=playwright&logoColor=white&labelColor=1e1e2e)
 
 </div>
 
