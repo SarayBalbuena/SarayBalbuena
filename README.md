@@ -27,27 +27,16 @@ I work mostly with **React and TypeScript**, and I like writing the backend that
 
 ## 🤖 AI at work
 
-At Seat Code I've set up an AI-assisted workflow for our frontend team, built around **Claude Code**. This is how a task flows through it:
+A big part of my day-to-day at Seat Code is building and maintaining the **AI-assisted workflow** our frontend team uses, built around **Claude Code**. It's not just using an assistant: I design how it works, what it can touch and how we know it's doing a good job.
 
-```mermaid
-flowchart LR
-    A["🎫 Jira story<br/><sub>via MCP</sub>"] --> B["🧩 Plan<br/><sub>architecture agent</sub>"]
-    B --> C["⌨️ Build<br/><sub>skills + conventions</sub>"]
-    C --> D["🧪 Test<br/><sub>test-writer agent</sub>"]
-    D --> E["🎨 Check<br/><sub>Figma comparison</sub>"]
-    E --> F["✅ Verify<br/><sub>lint · types · tests</sub>"]
-    F --> G["🔍 AI review"]
-    G --> H["🚀 Pull request"]
-
-    classDef step fill:#2563EB,stroke:#1E3A8A,color:#fff,rx:8,ry:8;
-    class A,B,C,D,E,F,G,H step;
-```
-
-**Around it**
-
-- 🛡 **Guardrails**: permission rules, hooks that auto-format every edit and block risky changes, and a `REVIEW.md` that tells AI reviewers what is worth flagging
-- 📏 **Evals**: skills and agents are validated against test cases, so the workflow can be measured and improved
-- 🔌 **MCP**: Figma, Jira and Notion connected, including release comments posted back to Jira
+- **Agents**: I define specialised agents for architecture advice, writing tests, authoring PRs, updating dependencies and checking Figma, each with its own scope and instructions
+- **Skills and commands**: I write reusable skills for creating components and features following our conventions, opening PRs, validating stories, updating dependencies and running the full verification gate in one command
+- **Design to code**: I automate checking what we build against Figma, with visual comparisons and evidence packs attached to the work
+- **Integrations**: I connect the assistant through MCP to Figma, Jira and Notion, so it can read designs and tickets and post release comments back
+- **Guardrails**: I configure permissions, hooks that auto-format every edit and block risky changes, and review guidelines that tell AI reviewers what is worth flagging
+- **Review process**: I run AI code review before every PR and triage automated review comments before applying any of them
+- **Measuring it**: I write evals to validate agents and skills against test cases, so the workflow can be improved with data and not by feel
+- **Documentation for the AI**: I maintain the project's `CLAUDE.md`, rules and architecture docs so the assistant follows the same conventions as the team
 
 ## 🪂 Featured: Wind Tunnel Logbook
 
