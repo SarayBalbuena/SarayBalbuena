@@ -22,13 +22,20 @@ I work mostly with **React and TypeScript**, and I like writing the backend that
 ## ⚡ Right now
 
 - 🔨 **Building** Wind Tunnel Logbook, a full-stack app with React 19 and NestJS
-- 🧠 **Exploring** AI agents, MCP and how they fit into everyday frontend work
+- 🧠 **Exploring** how AI agents and MCP fit into everyday frontend work
 - 🪂 **Off the keyboard** indoor skydiving, and the reason the logbook exists
 
-## 🤖 AI & automation
+## 🤖 AI at work
 
-- **Agentic workflows**: custom Claude Code agents, skills, slash commands and hooks to automate reviews, validation and repetitive dev tasks
-- **MCP integrations**: connecting AI assistants to Figma, Jira and Notion so design, tickets and docs feed straight into the code
+At Seat Code I've set up an AI-assisted workflow for our frontend team, built around **Claude Code**:
+
+- 🧩 **Specialised agents**: architecture advisor, test writer, PR author, dependency updater and Figma checker, each with its own scope and instructions
+- 🛠 **Reusable skills and commands**: create components and features following our conventions, open PRs, verify the whole gate (lint, types, tests) in one pass
+- 🎨 **Design to code**: checking implementations against Figma, with visual comparisons and evidence packs attached to the work
+- 🎫 **Jira and Notion in the loop**: validating stories against their acceptance criteria and posting release comments through MCP
+- 🛡 **Guardrails**: permission rules, hooks that auto-format every edit and block risky changes, and a `REVIEW.md` that tells AI reviewers what is worth flagging
+- ✅ **Review loop**: AI code review before every PR, plus triage of automated review comments before touching the code
+- 📏 **Evals**: validation of skills and agents against test cases, so the workflow can be measured and improved
 
 ## 🪂 Featured: Wind Tunnel Logbook
 
@@ -36,13 +43,6 @@ Track your indoor skydiving flight time: individual, coaching and shared session
 
 - 🎨 **[Frontend](https://github.com/SarayBalbuena/wind-tunnel-registry-frontend)**: dashboard with Google sign-in, protected routes and light/dark mode. *React 19 · TypeScript · Vite · Chakra UI*
 - ⚙️ **[Backend](https://github.com/SarayBalbuena/wind-tunnel-registry-backend)**: REST API with Google OAuth2 + JWT, bulk import, reports and Swagger docs. *NestJS · MongoDB · Vitest · Docker*
-
-## 📂 More projects
-
-- 🎵 **[music-displayer](https://github.com/SarayBalbuena/music-displayer)**: Angular music manager with full CRUD against a mock iTunes-style API
-- 🗂 **[item-manager](https://github.com/SarayBalbuena/item-manager)**: Angular app to search, sort and favorite items · [live demo](https://saraybalbuena.github.io/item-manager/)
-- 📖 **[tfg-plantilla](https://github.com/SarayBalbuena/tfg-plantilla)**: final degree project, an interactive wiki for *Tsubasa Reservoir Chronicle* · [live site](https://saraybalbuena.github.io/tfg-plantilla/)
-- 🔎 **[React-Itunes](https://github.com/SarayBalbuena/React-Itunes)**: search albums in the iTunes catalog with grid and list views
 
 <div align="center">
 
